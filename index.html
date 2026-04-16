@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome — Let's Get Started</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="backdrop">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <main class="page">
+    <section class="panel panel-left">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <span class="brand-name">Ragtime</span>
+      </div>
+      <div class="panel-copy">
+        <p class="eyebrow">Client Intake</p>
+        <h1>Let's begin your<br/><em>next chapter.</em></h1>
+        <p class="lede">
+          A few quick details and we'll be in touch within one business day.
+          Your information stays private — always.
+        </p>
+        <ul class="bullets">
+          <li><span class="dot"></span>Thoughtful, human replies</li>
+          <li><span class="dot"></span>No spam, ever</li>
+          <li><span class="dot"></span>Encrypted end-to-end</li>
+        </ul>
+      </div>
+      <footer class="foot">&copy; <span id="year"></span> Ragtime Studio</footer>
+    </section>
+
+    <section class="panel panel-right">
+      <form id="intake-form" class="card" novalidate>
+        <header class="card-head">
+          <h2>Tell us about you</h2>
+          <p>All fields are required.</p>
+        </header>
+
+        <div class="row">
+          <div class="field">
+            <label for="firstName">First name</label>
+            <input id="firstName" name="firstName" type="text" autocomplete="given-name" placeholder="Ada" required />
+            <span class="error" data-for="firstName"></span>
+          </div>
+          <div class="field">
+            <label for="lastName">Last name</label>
+            <input id="lastName" name="lastName" type="text" autocomplete="family-name" placeholder="Lovelace" required />
+            <span class="error" data-for="lastName"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="ada@example.com" required />
+          <span class="error" data-for="email"></span>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567" required />
+          <span class="error" data-for="phone"></span>
+        </div>
+
+        <div class="field">
+          <label for="message">A short message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us a little about what you're looking for…" required></textarea>
+          <span class="error" data-for="message"></span>
+        </div>
+
+        <button type="submit" class="submit">
+          <span class="submit-label">Send intake</span>
+          <svg class="submit-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </button>
+
+        <p class="fine">By submitting you agree to our polite correspondence policy.</p>
+      </form>
+
+      <div id="success" class="success" hidden>
+        <div class="check" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h2>Thank you.</h2>
+        <p>We've received your details and will reach out shortly.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
